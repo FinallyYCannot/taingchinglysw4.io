@@ -1,0 +1,153 @@
+body{
+   /* background: linear-gradient(145deg, #001a1a, #033333, #069494); */
+    /* background: linear-gradient(120deg, #012626, #069494); */
+    /* margin: 0;
+    min-height: 100vh;
+    background: conic-gradient(
+      from 180deg at center,
+      #001414,
+      #033333,
+      #069494,
+      #033333,
+      #001414
+    ); */
+    min-height: 100vh;
+  margin: 0;
+  background: conic-gradient(
+  #001010,
+  #035757,
+  #00ffff,
+  #069494,
+  #035757,
+  #001010
+);
+}
+@font-face {
+  font-family: "Ubuntu Regular";
+  src: url(/fonts/Satoshi-Regular.otf);
+}
+@font-face {
+  font-family: "Ubuntu Medium";
+  src: url(/fonts/Satoshi-Medium.otf);
+}
+@font-face {
+  font-family: "Ubuntu Bold";
+  src: url(/fonts/Satoshi-Bold.otf);
+}
+
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 500px;
+    height: 400px;
+    /* background-color: rgba(255, 255, 255, 0.037);
+    backdrop-filter: blur(24px);
+    border-radius: 36px;
+    box-shadow: rgba(30, 30, 30, 0.132) 0px 0px 64px; */
+    background: linear-gradient(
+    135deg,
+    rgba(6,148,148,0.25),
+    rgba(255,255,255,0.05)
+    );
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 10px 40px rgba(6,148,148,0.35);
+    border-radius: 36px;
+
+
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+h3{
+    font-family: "Ubuntu Bold";
+    font-size: 24px;
+    margin: 0;
+    color: white;
+}
+button{
+    font-family: "Ubuntu Medium";
+    font-size: 16px;
+    width: 360px;
+    height: 48px;
+    border: none;
+    /* border-radius: 24px;
+    background-color: #088484; */
+
+    background: linear-gradient(
+    135deg,
+    rgba(6,148,148,0.25),
+    rgba(255,255,255,0.05)
+    );
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.323);
+    /* box-shadow: 0 10px 40px rgba(6,148,148,0.35); */
+    border-radius: 24px;
+    color: white;
+    transition: all ease-in 0.3s;
+    cursor: pointer;
+}
+button:hover{
+    background: linear-gradient(
+    135deg,
+    rgba(6,148,148,0.35),
+    rgba(255,255,255,0.15)
+    );
+    transform: translateY(-2px);
+    box-shadow: #069494 0px 10px 50px -12px;
+
+    transition: all ease-in 0.3s;
+
+}
+#resultBox{
+  height: 60px;
+  width: 360px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.result{
+    /* background-color: aquamarine; */
+    height: 60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-family: "Ubuntu Bold";
+    font-size: 22px;
+
+    /* border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.201);
+    color: white; */
+
+    background: linear-gradient(
+    135deg,
+    rgba(6,148,148,0.25),
+    rgba(255,255,255,0.05)
+    );
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.323);
+    /* box-shadow: 0 10px 40px rgba(6,148,148,0.35); */
+    border-radius: 12px;
+    color: white;
+    transition: all 0.3s ease;
+
+}
+.result:hover{
+  background: linear-gradient(
+    135deg,
+    rgba(6,148,148,0.45),
+    rgba(255,255,255,0.25)
+    );
+    box-shadow: #4cfafa 0px 10px 50px -12px;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
